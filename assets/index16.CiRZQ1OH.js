@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime.BLXQ4ufn.js";import{K as t,nt as n,tt as r}from"./theme.BhDNqI-8.js";var i=e({listItemResolver:()=>a}),a=t({cast(e){return typeof e==`string`&&(e={name:e}),e},defaults:{"@type":`ListItem`},resolve(e,t){return typeof e.item==`string`?e.item=n(t.meta.host,e.item):typeof e.item==`object`&&(e.item=r(e.item,t)),e}});export{a as n,i as t};

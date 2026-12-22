@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime.BLXQ4ufn.js";import{K as t}from"./theme.BhDNqI-8.js";var n=e({openingHoursResolver:()=>r}),r=t({defaults:{"@type":`OpeningHoursSpecification`,opens:`00:00`,closes:`23:59`}});export{r as n,n as t};
