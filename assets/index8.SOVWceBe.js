@@ -1,0 +1,1 @@
+import{t}from"./index28.CLMsBPNS.js";import{K as e,tt as n}from"./theme.CJTvpKgx.js";var r=e({defaults:{"@type":`Place`},resolve(e,r){return typeof e.address!=`string`&&(e.address=n(e.address,r,t)),e}});export{r as placeResolver};

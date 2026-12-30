@@ -1,0 +1,1 @@
+import{a as e}from"./index3.JYw5v0oL.js";import{t}from"./schema-org.SD01-lvP.CaaQubgF.js";import{K as n,tt as r}from"./theme.CJTvpKgx.js";var i=n({defaults:{"@type":`Review`},inheritMeta:[`inLanguage`],resolve(n,i){return n.reviewRating=r(n.reviewRating,i,t),n.author=r(n.author,i,e),n}});export{i as reviewResolver};

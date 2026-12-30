@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime.BLXQ4ufn.js";import{K as t}from"./theme.CJTvpKgx.js";var e=n({readActionResolver:()=>r}),r=t({defaults:{"@type":`ReadAction`},resolve(n,t){return n.target.includes(t.meta.url)||n.target.unshift(t.meta.url),n}});export{r as n,e as t};

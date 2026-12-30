@@ -1,0 +1,1 @@
+import{K as e,rt as t,tt as r}from"./theme.CJTvpKgx.js";import{n}from"./index16.CvICwRQB.js";var i=e({defaults:{"@type":`ItemList`},resolve(e,i){if(e.itemListElement){let a=1;e.itemListElement=r(e.itemListElement,i,n,{array:!0,afterResolve(e){t(e,`position`,a++)}})}return e}});export{i as itemListResolver};

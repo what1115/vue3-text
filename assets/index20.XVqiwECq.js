@@ -1,0 +1,1 @@
+import{K as e,X as t,nt as n,tt as r}from"./theme.CJTvpKgx.js";import{a}from"./index3.JYw5v0oL.js";var i=e({defaults:{"@type":`MusicGroup`},idPrefix:`host`,inheritMeta:[{meta:`host`,key:`url`}],resolve(e,i){return e.foundingDate&&=t(e.foundingDate),e.dissolutionDate&&=t(e.dissolutionDate),e.url&&=n(i.meta.host,e.url),e.member=r(e.member,i,a),e}});export{i as musicGroupResolver};

@@ -1,0 +1,1 @@
+import{K as e,Z as o,q as n,rt as r,tt as i}from"./theme.CJTvpKgx.js";import{a,t}from"./index3.JYw5v0oL.js";var s=e({defaults:{"@type":`Comment`},idPrefix:`url`,resolve(e,n){return e.author=i(e.author,n,a,{root:!0}),e.dateCreated=o(e.dateCreated),e.dateModified=o(e.dateModified),e},resolveRootNode(e,{find:o}){let i=o(t);i&&r(e,`about`,n(i))}});export{s as commentResolver};

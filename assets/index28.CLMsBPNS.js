@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime.BLXQ4ufn.js";import{K as t}from"./theme.CJTvpKgx.js";var e=n({addressResolver:()=>r}),r=t({defaults:{"@type":`PostalAddress`}});export{e as n,r as t};
